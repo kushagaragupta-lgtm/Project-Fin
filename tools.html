@@ -1,0 +1,73 @@
+
+<!doctype html><html lang="en"><head>
+<title>Tools – Finlite</title>
+
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="description" content="Finlite – clean, fast finance insights, tools, and explainers."/>
+<link rel="icon" href="assets/logo.svg"/>
+<link rel="preload" href="assets/style.css" as="style">
+<link rel="stylesheet" href="assets/style.css"/>
+<script defer src="assets/script.js"></script>
+<script type="application/ld+json">
+{
+ "@context":"https://schema.org",
+ "@type":"WebSite",
+ "name":"Finlite",
+ "url":"https://example.com",
+ "potentialAction":{
+   "@type":"SearchAction",
+   "target":"https://example.com/markets.html?q={search_term_string}",
+   "query-input":"required name=search_term_string"
+ }
+}
+</script>
+
+</head><body id="tools">
+
+<div class="nav">
+  <div class="container">
+    <a class="brand" href="index.html" aria-label="Finlite Home">
+      <img src="assets/logo.svg" alt="Finlite Logo" width="28" height="28"/>
+      <span>Finlite</span>
+    </a>
+    <a href="markets.html">Markets</a>
+    <a href="tools.html">Tools</a>
+    <a href="blog.html">Blog</a>
+    <span class="spacer"></span>
+    <a class="btn" href="contact.html">Get in touch</a>
+  </div>
+</div>
+
+<div class="container section">
+  <h2>Financial tools</h2>
+  <div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(280px,1fr));">
+    <div class="card tool">
+      <h3>SIP Calculator</h3>
+      <form id="sip-form">
+        <label>Monthly investment (₹)</label>
+        <input id="sip-monthly" class="input" type="number" value="10000" min="0" step="500"/>
+        <label>Expected annual return (%)</label>
+        <input id="sip-rate" class="input" type="number" value="12" min="0" step="0.5"/>
+        <label>Years</label>
+        <input id="sip-years" class="input" type="number" value="10" min="1" max="50"/>
+      </form>
+      <div id="sip-out" class="result"></div>
+      <canvas id="sip-canvas" width="600" height="320" aria-label="SIP growth chart"></canvas>
+    </div>
+
+    <div class="card tool">
+      <h3>Loan EMI Calculator</h3>
+      <form id="emi-form">
+        <label>Principal (₹)</label>
+        <input id="emi-principal" class="input" type="number" value="2500000" min="0" step="10000"/>
+        <label>Annual interest rate (%)</label>
+        <input id="emi-rate" class="input" type="number" value="9" min="0" step="0.1"/>
+        <label>Tenure (months)</label>
+        <input id="emi-months" class="input" type="number" value="240" min="1" step="1"/>
+      </form>
+      <div id="emi-out" class="result"></div>
+    </div>
+  </div>
+</div>
+</body></html>
